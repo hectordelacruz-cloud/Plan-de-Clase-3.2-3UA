@@ -1,0 +1,42 @@
+import pyfiglet
+Titulo = pyfiglet.figlet_format("Hector")
+
+
+from colorama import init, Fore, Back, Style
+init()
+print(Fore.LIGHTCYAN_EX + Titulo + Style.RESET_ALL)
+print(Fore.LIGHTWHITE_EX)
+
+# POO en Python
+class Calculadora():
+    def __init__(self, num1, num2):
+        self ._num1=num1
+        self ._num2=num2
+
+    def suma(self):
+        resultado=self ._num1 + self ._num2
+        print(f"➕ El resultado de la suma es: {self ._num1} + {self ._num2} = { resultado}")
+
+    def resta(self):
+        resultado=self ._num1 - self ._num2
+        print(f"➖ El resultado de la resta es: {self ._num1} - {self ._num2} = { resultado}")
+
+    def division(self):
+        resultado=self ._num1 // self ._num2
+        print(f"➗ El resultado de la divison es: {self ._num1} // {self ._num2} = { resultado}")
+
+    def multiplicacion(self):
+        resultado=self ._num1 + self ._num2
+        print(f"✖️ El resultado de la multiplicacion es: {self ._num1} * {self ._num2} = { resultado}")
+
+operacion=Calculadora(16, 5)
+operacion.suma ()
+
+operacion=Calculadora(16, 5)
+operacion.resta()
+
+operacion=Calculadora(16, 3)
+operacion.division()
+
+operacion=Calculadora(8, 4)
+operacion.multiplicacion()
